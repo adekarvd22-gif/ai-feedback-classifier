@@ -1,0 +1,21 @@
+review_id,customer_name,review_text,rating,date
+1,Alice M.,"The product stopped working after just two days. I've contacted support three times and no one has responded. This is completely unacceptable.",1,2024-01-03
+2,Bob T.,"Absolutely love this! Fast shipping, great quality, and the customer service team was super helpful when I had a question.",5,2024-01-04
+3,Carol S.,"Decent product but way overpriced for what you get. I've seen the same thing for half the cost elsewhere.",3,2024-01-05
+4,David R.,"My order arrived a week late and the packaging was damaged. The item itself seems fine but the experience was frustrating.",2,2024-01-06
+5,Eva P.,"The app crashes every time I try to check out. I've tried on two different phones and the problem persists. Please fix this urgently.",1,2024-01-07
+6,Frank L.,"Really impressed with the build quality. Exactly as described and arrived ahead of schedule. Will definitely buy again.",5,2024-01-08
+7,Grace H.,"Support team resolved my issue within hours. Very professional and friendly. Rare to see this level of service these days.",5,2024-01-09
+8,Henry W.,"The price went up by 30% overnight with no explanation. Loyal customer here but this kind of thing makes me reconsider.",2,2024-01-10
+9,Iris K.,"Completely wrong item delivered. I ordered a blue model and got red. I need this corrected immediately for an event tomorrow.",1,2024-01-11
+10,Jack N.,"Good value for money. Nothing extraordinary but does exactly what it says. Setup was easy and instructions were clear.",4,2024-01-12
+11,Karen B.,"Website keeps timing out during payment. Lost my cart twice. Very frustrating experience and I nearly gave up.",2,2024-01-13
+12,Leo F.,"Outstanding product. The quality far exceeds my expectations and the delivery was incredibly fast. Highly recommend.",5,2024-01-14
+13,Mia C.,"The subscription was cancelled without notice and I was still charged. This needs to be resolved right away.",1,2024-01-15
+14,Noah D.,"Packaging could be more eco-friendly but the product itself is solid. Works as advertised and arrived on time.",4,2024-01-16
+15,Olivia T.,"Customer service rep was rude and dismissive when I called about my missing order. Completely unprofessional.",1,2024-01-17
+16,Paul A.,"Great experience overall. Easy to navigate website, smooth checkout, and the product is exactly what I needed.",5,2024-01-18
+17,Quinn R.,"Product quality has noticeably declined compared to my last purchase six months ago. Very disappointed.",2,2024-01-19
+18,Rachel S.,"Shipping was slower than expected but the product itself is excellent. Would order again despite the delay.",4,2024-01-20
+19,Sam T.,"The login system locks me out after one wrong attempt with no reset option. This is a critical bug that needs immediate attention.",1,2024-01-21
+20,Tina U.,"Wonderful experience from start to finish. The team clearly cares about their customers. Five stars without hesitation.",5,2024-01-22
